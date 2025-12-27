@@ -1,0 +1,38 @@
+# Sensitive Data - DO NOT COMMIT
+12word.txt
+*_victim_*.json
+wallets_with_balance.json
+RECOVERED_PRIVATE_KEY*.json
+RECOVERED_PRIVATE_KEY*.txt
+*private_key*.json
+*private_key*.txt
+
+# Personal seed phrases and keys
+*.wif
+*.priv
+
+# API Keys
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+venv/
+*.log
+
+# OS
+.DS_Store
+
+# Large data files
+blockstream_complete_data.json
+blockcypher_full_address_data.json
+spending_transactions_complete.json
+*.zip
+Lattice-Attack-main/
+
+# Example files are OK
+!12word.txt.example
+!*.example

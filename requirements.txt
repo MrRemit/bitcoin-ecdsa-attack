@@ -1,0 +1,24 @@
+# ECDSA SVP Attack Tool - Python Dependencies
+
+# Core cryptographic libraries
+# Note: We implement our own ECDSA for educational purposes,
+# but these can be used for comparison and validation
+
+# Lattice reduction (optional - for advanced attacks)
+# fpylll>=0.5.9  # Uncomment for full lattice reduction support
+# Requires: apt-get install libfplll-dev libmpfr-dev (Debian/Ubuntu)
+# or: brew install fplll mpfr (macOS)
+
+# Number theory
+sympy>=1.12
+
+# Bitcoin support (optional - for parsing real transactions)
+# python-bitcoinlib>=0.12.0  # Uncomment for full Bitcoin support
+
+# CLI interface
+click>=8.1.0
+
+# JSON handling (built-in)
+# hashlib (built-in)
+# hmac (built-in)
+# secrets (built-in)

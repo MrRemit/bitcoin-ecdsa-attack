@@ -1,0 +1,10 @@
+# Bitcoin Seed Phrase Balance Checker
+# One seed phrase per line (12, 15, 18, 21, or 24 words)
+# Lines starting with # are ignored
+
+# Example seed phrases (these are from BIP39 test vectors):
+abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about
+legal winner thank year wave sausage worth useful legal winner thank yellow
+letter advice cage absurd amount doctor acoustic avoid letter advice cage above
+
+# Add your seed phrases below (one per line):
